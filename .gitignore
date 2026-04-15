@@ -1,0 +1,16 @@
+﻿# Environment files (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
+# Secret files
+*.pem
+*.key
+*.cert
+*.secret
+
+# Credentials
+credentials.json
+secrets.json
